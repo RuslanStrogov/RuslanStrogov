@@ -10,7 +10,7 @@
 
 ## 🧭 Technologies and areas
 
-**47 repositories** in total — 23 public and 24 private. The private ones are production and infrastructure work: code is closed, the stack is the same.
+**54 repositories** in total — 23 public and 31 private. The private ones are production and infrastructure work: code is closed, the stack is the same.
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=py,ts,js,cs,go,cpp,c,nestjs,nodejs&theme=dark&perline=9" height="36" alt="Python, TypeScript, JavaScript, C#, Go, C++, C, NestJS, Node.js"/><br/>
@@ -20,12 +20,12 @@
 
 | Area | Technologies | What's been built |
 |---|---|---|
-| <img src="https://skillicons.dev/icons?i=py,ts,docker,linux&theme=dark&perline=4" height="20" alt=""/><br/>**AI agents & bots** | Python, TypeScript, Bot APIs (Telegram / MAX / VK), webhooks, long polling, inline keyboards, Docker, systemd | Plugins and bridges between messengers and an AI agent: [max-hermes-plugin](https://github.com/RuslanStrogov/max-hermes-plugin) ★9 · [max-hermes](https://github.com/RuslanStrogov/max-hermes) ★8 · [max-openclaw](https://github.com/RuslanStrogov/max-openclaw) ★4 · [max-shared](https://github.com/RuslanStrogov/max-shared) · [awesome-max-integrations](https://github.com/RuslanStrogov/awesome-max-integrations) |
+| <img src="https://skillicons.dev/icons?i=py,ts,docker,linux&theme=dark&perline=4" height="20" alt=""/><br/>**AI agents & bots** | Python, TypeScript, Bot APIs (Telegram / MAX / VK), webhooks, long polling, inline keyboards, Docker, systemd | Plugins and bridges between messengers and an AI agent: [max-hermes-plugin](https://github.com/RuslanStrogov/max-hermes-plugin) ★9 · [max-hermes](https://github.com/RuslanStrogov/max-hermes) ★8 · [max-openclaw](https://github.com/RuslanStrogov/max-openclaw) ★4 · [awesome-max-integrations](https://github.com/RuslanStrogov/awesome-max-integrations) · [android-mcp](https://github.com/RuslanStrogov/android-mcp) ★3 |
 | <img src="https://skillicons.dev/icons?i=ts,angular,nodejs,nginx&theme=dark&perline=4" height="20" alt=""/><br/>**Streaming & video** | TypeScript, Wowza, RTSP / HLS / WebRTC, MediaMTX, go2rtc, Angular | Streaming control panel, multi-camera operator dashboards, players with bitrate switching and multi-audio |
-| <img src="https://skillicons.dev/icons?i=linux,docker,nginx,bash&theme=dark&perline=4" height="20" alt=""/><br/>**Infrastructure & networks** | Linux, Docker, nginx, OpenWrt, WireGuard / L2TP, PowerShell, Bash, self-hosted runners | Hosting cluster with 30+ sites, network inventory and monitoring, router and Windows configs, backups and watchdogs |
-| <img src="https://skillicons.dev/icons?i=py,postgres,redis,mongodb&theme=dark&perline=4" height="20" alt=""/><br/>**Data & automation** | Python, TypeScript, PostgreSQL, MySQL, MongoDB, Redis, Qdrant, scraping | Marketplace margin monitoring, social-media publishing, AI/ML market research — [super-ai-ru](https://github.com/RuslanStrogov/super-ai-ru) |
-| <img src="https://skillicons.dev/icons?i=angular,rxjs,ts,postgres&theme=dark&perline=4" height="20" alt=""/><br/>**Engineering frontend** | Angular 1.x → modern, NestJS, Nx, RxJS, Angular Material, Ionic, PostgreSQL | [robotics-core-ui](https://github.com/RuslanStrogov/robotics-core-ui) ★3 · [taxi-api-web-mobile](https://github.com/RuslanStrogov/taxi-api-web-mobile) · [nx-nest-angular-ionic](https://github.com/RuslanStrogov/nx-nest-angular-ionic) · [mi-band-watchface-editor-material](https://github.com/RuslanStrogov/mi-band-watchface-editor-material) · [brom-casino](https://github.com/RuslanStrogov/brom-casino) |
-| <img src="https://skillicons.dev/icons?i=js,ts,githubactions&theme=dark&perline=3" height="20" alt=""/><br/>**Chrome extensions** | JavaScript, TypeScript, Manifest V3 | [chrome-roonyx](https://github.com/RuslanStrogov/chrome-roonyx) — content filtering; a second extension (AI new-tab panel) is private |
+| <img src="https://skillicons.dev/icons?i=linux,docker,nginx,bash&theme=dark&perline=4" height="20" alt=""/><br/>**Infrastructure & networks** | Linux, Docker, nginx, OpenWrt, WireGuard / L2TP, PowerShell, Bash, self-hosted runners | Hosting cluster with 30+ sites, network inventory ([network-map](https://github.com/RuslanStrogov/network-map)) and monitoring ([network-scanner](https://github.com/RuslanStrogov/network-scanner)), router/Windows configs, [brom-vpn](https://github.com/RuslanStrogov/brom-vpn) client, backups and watchdogs |
+| <img src="https://skillicons.dev/icons?i=py,postgres,redis,mongodb&theme=dark&perline=4" height="20" alt=""/><br/>**Data & automation** | Python, TypeScript, PostgreSQL, MySQL, MongoDB, Redis, Qdrant, scraping | Marketplace margin monitoring, social-media publishing, AI/ML market research, AI platform [super-ai-ru](https://github.com/RuslanStrogov/super-ai-ru) |
+| <img src="https://skillicons.dev/icons?i=angular,rxjs,ts,postgres&theme=dark&perline=4" height="20" alt=""/><br/>**Engineering frontend** | Angular 1.x → modern, NestJS, Nx, RxJS, Angular Material, Ionic, PostgreSQL | [taxi-api-web-mobile](https://github.com/RuslanStrogov/taxi-api-web-mobile) · [nx-nest-angular-ionic](https://github.com/RuslanStrogov/nx-nest-angular-ionic) · [mi-band-watchface-editor-material](https://github.com/RuslanStrogov/mi-band-watchface-editor-material) · [robotics-core-ui](https://github.com/RuslanStrogov/robotics-core-ui) ★3 · [brom-casino](https://github.com/RuslanStrogov/brom-casino) |
+| <img src="https://skillicons.dev/icons?i=js,ts,githubactions&theme=dark&perline=3" height="20" alt=""/><br/>**Chrome extensions** | JavaScript, TypeScript, Manifest V3 | [chrome-roonyx](https://github.com/RuslanStrogov/chrome-roonyx) — VTIGER helper (Trello cards, Discord login); new-tab extensions (AI dashboards) are private |
 | <img src="https://skillicons.dev/icons?i=cpp,c,arduino,raspberrypi&theme=dark&perline=4" height="20" alt=""/><br/>**Embedded & hardware** | C/C++, Arduino, Raspberry Pi, serial, Python | [com-pinger](https://github.com/RuslanStrogov/com-pinger) ★4 · [robot-catty](https://github.com/RuslanStrogov/robot-catty) ★1 |
 
 ---
@@ -135,11 +135,11 @@ Node.js ↔ Arduino over serial: RTT measurement, auto-reconnect, CLI args. Embe
 <tr>
 <td align="center" width="50%">
 
-### 🎛️ [robotics-core-ui](https://github.com/RuslanStrogov/robotics-core-ui) ★3
+### 🎛️ [robotics-core-ui](https://github.com/RuslanStrogov/robotics-core-ui) ★3 · <sub>archived</sub>
 
 <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/> <img src="https://img.shields.io/badge/Nx-143055?style=flat-square"/>
 
-Nx monorepo: speech synthesis and recognition, load balancing, database layer.
+Nx monorepo (Angular 14 + Nebular, NestJS 9) — robot control-panel prototype. Current version — [robot-catty](https://github.com/RuslanStrogov/robot-catty).
 
 </td>
 <td align="center" width="50%">
@@ -148,7 +148,7 @@ Nx monorepo: speech synthesis and recognition, load balancing, database layer.
 
 <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
 
-Game platform monorepo: NestJS + Next.js, PostgreSQL, Redis, Telegram Mini App, TON, Turborepo.
+Game platform monorepo: NestJS + Next.js, in-house games + Pragmatic Play, crypto wallet, PWA, Turborepo.
 
 </td>
 </tr>
@@ -157,9 +157,9 @@ Game platform monorepo: NestJS + Next.js, PostgreSQL, Redis, Telegram Mini App, 
 
 ### 🧩 [chrome-roonyx](https://github.com/RuslanStrogov/chrome-roonyx) ★1
 
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/Chrome_MV3-4285F4?style=flat-square&logo=googlechrome&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/Chrome_MV2-4285F4?style=flat-square&logo=googlechrome&logoColor=white"/>
 
-Chrome extension: content blocking and filtering on Manifest V3.
+VTIGER helper for Chrome: creating Trello cards and Discord login (MV2, experimental).
 
 </td>
 <td align="center" width="50%">
@@ -172,9 +172,30 @@ Raspberry Pi + Arduino robot with a web control UI: servos, RGB LEDs, serial lin
 
 </td>
 </tr>
+<tr>
+<td align="center" width="50%">
+
+### 🧠 [super-ai-ru](https://github.com/RuslanStrogov/super-ai-ru)
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white"/>
+
+Open-source AI platform — a Russian analogue of Abacus.ai: assistant to all LLMs, agent builder, RAG, MLOps, GenAI. Production at ai.strogov.com.
+
+</td>
+<td align="center" width="50%">
+
+### 📱 [android-mcp](https://github.com/RuslanStrogov/android-mcp) ★3
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/MCP-8B5CF6?style=flat-square"/> <img src="https://img.shields.io/badge/ADB-3DDC84?style=flat-square&logo=android&logoColor=white"/>
+
+MCP server to control Android devices over the network (wireless ADB): async, multi-device, a screenshot is returned to the agent as an image.
+
+</td>
+</tr>
 </table>
 
 ---
+
 <table>
 <tr>
 <td valign="top" width="58%">
