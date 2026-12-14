@@ -296,12 +296,23 @@ Situation centre:
 
 ## 📄 Resumes on hh.ru
 
-**13 years 6 months** of experience · 14 entries<br/>
-**28 skills** · visible to employers
+**13 years 6 months** of experience · **8 resumes** · visible to employers
 
-**Active resumes** — open inside an hh.ru account:
+1. [Fullstack — Angular / Node.js](https://hh.ru/resume/806cdf03ff1033cacf0039ed1f6961667a4957) · 175,000 ₽
+2. [Backend — Node.js / NestJS](https://hh.ru/resume/a9852280ff116f2f990039ed1f514947566c51) · 250,000 ₽
+3. [AI/LLM engineer](https://hh.ru/resume/80e49314ff116f2ff70039ed1f6f3878646234) · 210,000 ₽
+4. [Frontend — Angular](https://hh.ru/resume/77e0c2f9ff116f30150039ed1f4a4441674178) · 200,000 ₽
+5. [Electronics engineer](https://hh.ru/resume/19266b3dff116f30370039ed1f316d5830786d) · 150,000 ₽
+6. [Fullstack TS — Angular / Node.js](https://hh.ru/resume/dc01d72dff0b5c58300039ed1f303244465547) · 150,000 ₽
+7. [Systems analyst](https://hh.ru/resume/4e450e45ff10e7b1530039ed1f6978456b494d) · 180,000 ₽
+8. [DevOps engineer](https://hh.ru/resume/701d7e2bff10d824d90039ed1f4b4b6a4d765a) · 205,000 ₽
 
-• [Fullstack developer](https://hh.ru/resume/806cdf03ff1033cacf0039ed1f6961667a4957)<br/>• [Backend Node.js / NestJS](https://hh.ru/resume/a9852280ff116f2f990039ed1f514947566c51)<br/>• [AI/LLM engineer](https://hh.ru/resume/80e49314ff116f2ff70039ed1f6f3878646234)<br/>• [Frontend Angular](https://hh.ru/resume/77e0c2f9ff116f30150039ed1f4a4441674178)<br/>• [Software engineer · integrations, embedded](https://hh.ru/resume/19266b3dff116f30370039ed1f316d5830786d)
+<sub>Resume links open inside an hh.ru account.</sub>
+
+**🧰 Freelance profiles**
+
+• 🔨 [Kwork](https://kwork.ru/user/brombombom) — service cards: websites, bots, AI integrations<br/>
+• ⚙️ [FL.ru](https://www.fl.ru/users/ruslan71260/) — portfolio and services
 
 📍 Kremyonki (south of Moscow area) · remote<br/>
 Moscow / Moscow region — only with full relocation covered by the employer<br/>
