@@ -296,12 +296,23 @@ MCP-сервер для Android по сети (wireless ADB): async, мульт�
 
 ## 📄 Резюме на hh.ru
 
-**13 лет 6 месяцев** опыта · 14 записей<br/>
-**28 навыков** · видимость открыта работодателям
+**13 лет 6 месяцев** опыта · **8 резюме** · видимость открыта работодателям
 
-**Активные резюме** — открываются в аккаунте hh.ru:
+1. [Fullstack — Angular / Node.js](https://hh.ru/resume/806cdf03ff1033cacf0039ed1f6961667a4957) · 175 000 ₽
+2. [Backend — Node.js / NestJS](https://hh.ru/resume/a9852280ff116f2f990039ed1f514947566c51) · 250 000 ₽
+3. [AI/LLM-инженер](https://hh.ru/resume/80e49314ff116f2ff70039ed1f6f3878646234) · 210 000 ₽
+4. [Frontend — Angular](https://hh.ru/resume/77e0c2f9ff116f30150039ed1f4a4441674178) · 200 000 ₽
+5. [Инженер-электронщик](https://hh.ru/resume/19266b3dff116f30370039ed1f316d5830786d) · 150 000 ₽
+6. [Fullstack TS — Angular / Node.js](https://hh.ru/resume/dc01d72dff0b5c58300039ed1f303244465547) · 150 000 ₽
+7. [Системный аналитик](https://hh.ru/resume/4e450e45ff10e7b1530039ed1f6978456b494d) · 180 000 ₽
+8. [DevOps-инженер](https://hh.ru/resume/701d7e2bff10d824d90039ed1f4b4b6a4d765a) · 205 000 ₽
 
-• [Fullstack-разработчик](https://hh.ru/resume/806cdf03ff1033cacf0039ed1f6961667a4957)<br/>• [Backend Node.js / NestJS](https://hh.ru/resume/a9852280ff116f2f990039ed1f514947566c51)<br/>• [AI/LLM-инженер](https://hh.ru/resume/80e49314ff116f2ff70039ed1f6f3878646234)<br/>• [Frontend Angular](https://hh.ru/resume/77e0c2f9ff116f30150039ed1f4a4441674178)<br/>• [Инженер-программист · интеграции, embedded](https://hh.ru/resume/19266b3dff116f30370039ed1f316d5830786d)
+<sub>Ссылки резюме открываются под аккаунтом hh.ru.</sub>
+
+**🧰 Фриланс-профили**
+
+• 🔨 [Kwork](https://kwork.ru/user/brombombom) — карточки услуг: сайты, боты, AI-интеграции<br/>
+• ⚙️ [FL.ru](https://www.fl.ru/users/ruslan71260/) — портфолио и услуги
 
 📍 Кремёнки (юг Подмосковья) · удалённо<br/>
 Москва / МО — при полной релокации от работодателя<br/>
